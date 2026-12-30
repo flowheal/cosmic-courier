@@ -1,0 +1,9 @@
+[package]
+name = "cosmic-courier"
+version = "1.0.0"
+edition = "2021"
+description = "A fast ASCII terminal arcade game"
+
+[[bin]]
+name = "cosmic-courier"
+path = "src/main.rs"
